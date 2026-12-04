@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.3](https://github.com/Project-Colony/Collector/compare/v0.3.2...v0.3.3) (2026-12-04)
+
+
+### Fixes
+
+* **deps:** bump allocator-api2 from 0.2.21 to 0.2.22 ([#30](https://github.com/Project-Colony/Collector/issues/30)) ([2c25175](https://github.com/Project-Colony/Collector/commit/2c25175497aab9632b61e510f31f7c10c34930ed))
+* **deps:** bump the cargo-minor group with 7 updates ([#32](https://github.com/Project-Colony/Collector/issues/32)) ([11d6688](https://github.com/Project-Colony/Collector/commit/11d668886d367119e35acb716efe80288746af9f))
+
 ## [0.3.2](https://github.com/Project-Colony/Collector/compare/v0.3.1...v0.3.2) (2026-11-24)
 
 
