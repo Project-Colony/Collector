@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.4](https://github.com/Project-Colony/Collector/compare/v0.3.3...v0.3.4) (2026-12-25)
+
+
+### Fixes
+
+* **deps:** bump the cargo-minor group with 3 updates ([#40](https://github.com/Project-Colony/Collector/issues/40)) ([97bfe24](https://github.com/Project-Colony/Collector/commit/97bfe24a89a4f8b369430cc1d40494eaf8793de1))
+* **deps:** bump windows-sys from 0.61.2 to 0.101.0 ([#35](https://github.com/Project-Colony/Collector/issues/35)) ([2f3b188](https://github.com/Project-Colony/Collector/commit/2f3b188477fc08f237201d9e181fa5c539ef2c5a))
+
 ## [0.3.3](https://github.com/Project-Colony/Collector/compare/v0.3.2...v0.3.3) (2026-12-18)
 
 
