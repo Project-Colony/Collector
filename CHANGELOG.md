@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.5](https://github.com/Project-Colony/Collector/compare/v0.3.4...v0.3.5) (2027-01-01)
+
+
+### Fixes
+
+* **deps:** bump smallvec from 1.16.6 to 1.16.8 ([#43](https://github.com/Project-Colony/Collector/issues/43)) ([215c8df](https://github.com/Project-Colony/Collector/commit/215c8dfcd4be1efa49f77f02746038112fcc0366))
+* **deps:** bump the cargo-minor group with 12 updates ([#42](https://github.com/Project-Colony/Collector/issues/42)) ([80420aa](https://github.com/Project-Colony/Collector/commit/80420aa578ecdf33cce7c3696c420d50322d1f06))
+
 ## [0.3.4](https://github.com/Project-Colony/Collector/compare/v0.3.3...v0.3.4) (2026-12-25)
 
 
